@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+
+.header .logo {
+    font-size: 1.1cm;
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center; 
+    margin-left: 10px;
+}
+
+.header .logo img {
+    width: 80px;
+    margin-right: 5px; 
+}
+
+.header .logo span {
+    color: pink; 
+}
+
+.nav a {
+    position: relative;
+    font-size: 0.80cm;
+    color: #fff;
+    text-decoration: none;
+    margin-left: 40px;
+    z-index: 2;
+}
+
+.nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: #fff;
+    border-radius: 5px;
+    transform: scaleX(0);
+    transition: .5s;
+    z-index: 2;
+}
+
+.nav a:hover::after {
+    transform: scaleX(1);
+}
+
+.home {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url('../assets/images/assortmentTshirts1.jpeg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.home::before,
+.home::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 50%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.5), transparent);
+    z-index: 1;
+}
+
+.home::before {
+    left: 0;
+}
+
+.home::after {
+    right: 0;
+}
+
+.home .content {
+    max-width: 600px;
+    color: #fff;
+    z-index: 2;
+}
+
+.content h2 {
+    top: 50px;
+    font-size: 1cm;
+    letter-spacing: .03cm;
+    margin-left: 100px; 
+    z-index: 2;
+}
+
+.content p {
+    margin: 10px 100px 20px; 
+    z-index: 2;
+}
+
+.content a {
+    color: #fff;
+    text-decoration: none;
+    border: 2px solid #fff;
+    font-weight: 500;
+    padding: 10px 40px;
+    border-radius: 40px;
+    transition: .5s;
+    display: inline-block;
+    margin: 0 100px; 
+    z-index: 2;
+}
+
+.content a:hover {
+    background: #1e0b04;
+}
+
+.home .wrapper-login {
+    top: 50px;
+    position: relative; 
+    width: 440px;
+    margin: auto;
+}
+
+.wrapper-login h2 {
+    position: relative;
+    z-index: 2;
+    font-size: 1cm;
+    color: #fff;
+    text-align: center;
+}
+
+.wrapper-login .input-box {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 50px;
+    margin: 40px 0;
+}
+
+.input-box input {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: 1px solid #fff;
+    outline: none;
+    border-radius: 10px;
+    font-size: 0.5cm;
+    color: #fff;
+    padding: 0 25px 0 45px;
+}
+
+.input-box label {
+    z-index: 2;
+    position: absolute;
+    top: 70%;
+    left: 45px;
+    transform: translateY(-5);
+    font-size: 0.5cm;
+    color: #fff;
+    pointer-events: none;
+    transition: .5s;
+}
+
+.input-box input:focus~label,
+.input-box input:valid~label {
+    z-index: 2;
+    font-size: .5cm;
+    top: -3px;
+    left: 35px;
+}
+
+.input-box .icon {
+    z-index: 2;
+    position: absolute;
+    top: 14px;
+    left: 15px;
+    font-size: 0.5cm;
+    color: #fff;
+}
+
+.wrapper-login .remember-forget {
+    position: relative;
+    z-index: 2;
+    font-size: 0.50cm;
+    color: #fff;
+    font-weight: 500;
+    margin: -25ox 0 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.remember-forget label input {
+    position: relative;
+    z-index: 2;
+    accent-color: #1e0b04;
+    margin-right: 10px;
+}
+
+.remember-forget a {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    text-decoration: none;
+}
+
+.remember-forget a:hover {
+    position: relative;
+    z-index: 2;
+    text-decoration: underline;
+}
+
+.wrapper-login .btn {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    background: linear-gradient(90deg, #1e0b04, #71412a);
+    box-shadow: 0 8px 10px rgba(0, 0, 0, .5);
+    cursor: pointer;
+    font-size: 0.50cm;
+    color: #fff;
+    font-weight: 500;
+}
+
+.wrapper-login .register-link {
+    position: relative;
+    z-index: 2;
+    font-size: 0.5cm;
+    color: #fff;
+    text-align: center;
+    margin: 30px 0;
+}
+
+.register-link p a {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover {
+    position: relative;
+    z-index: 2;
+    text-decoration: underline;
+}
+
+.input-box .show-password {
+    z-index: 2;
+    position: absolute;
+    top: 90%;
+    right: 10px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #777;
+}
+
+.input-box .show-password ion-icon {
+    font-size: 1.2em;
+}
